@@ -1,4 +1,4 @@
-# Hi, I'm Seán Keenan 👋
+# Seán Keenan 
 
 I'm a final-year **BSc Digital Business & Innovation** student at **Dublin City University** (graduating 2027). I turn business data into clear decisions using Power BI, SQL and Python, and I've built reporting and automation in industry at **ESB**.
 
